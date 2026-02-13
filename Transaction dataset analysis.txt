@@ -1,0 +1,35 @@
+1. What is the total sales amount across all transactions?
+2. Which month had the highest total transaction amount?
+3. What is the average transaction amount per customer?
+4. What is the trend of total sales over months?
+5. What is the highest single transaction amount recorded?
+6. Which service category contributes the most to total revenue?
+7. Which product generated the highest revenue?
+8. How does the average transaction amount vary between services?
+9. How many unique customers made purchases?
+10. Which customers have spent the most overall?
+11. What is the average number of transactions per customer?
+12. Are there customers who made multiple purchases in different categories?
+13. What percentage of customers are repeat buyers?
+14. Which product category has the highest total sales?
+15. Which services are most popular by transaction count?
+16. For each service, which product type is purchased most frequently?
+17. What is the average transaction amount per product type?
+18. Are there specific services where customers spend significantly more?
+19. Which state has the highest total sales?
+20. Which city records the highest number of transactions?
+21. What is the average spending per transaction in each state?
+22. Are certain services more popular in specific states?
+23. Which states buy the most Outdoor Recreation products?
+24. Compare average spending between California and Texas customers.
+25. Which quarter of the year saw the highest sales?
+26. How does total sales vary month by month?
+27. What is the total number of transactions per month?
+28. Is there a particular season when sports equipment sales spike?
+29. How many transactions were done using credit?
+30. What is the total revenue generated from credit transactions?
+31. Is there a difference in average spending between credit and debit customers?
+32. Which states or cities should the company focus on for marketing high-value products?
+33. Should more inventory be stocked for Exercise & Fitness products given their popularity?
+34. Are there product categories with high sales but low average transaction amounts?
+35. Are there underperforming service categories that need promotional offers?
